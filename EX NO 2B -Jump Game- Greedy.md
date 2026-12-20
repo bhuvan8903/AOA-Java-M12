@@ -44,8 +44,8 @@ Print the minimum number of jumps to reach the last index (or -1 if unreachable)
 ```
 /*
 Program to implement Reverse a String
-Developed by: SURYAMALAR V 
-Register Number: 212223230224
+Developed by: Bhuvaneshwaran H
+Register Number: 212223240018
 */
 import java.util.Scanner;
 
