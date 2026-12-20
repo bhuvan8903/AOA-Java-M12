@@ -29,8 +29,8 @@ Print the total number of content (satisfied) children i and stop the program.
 ```
 /*
 Program to implement Reverse a String
-Developed by: SURYAMALAR V
-Register Number: 212223230224
+Developed by: Bhuvaneshwaran H
+Register Number: 212223240018
 */
 
 import java.util.*;
